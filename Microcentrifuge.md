@@ -2,9 +2,7 @@ The first machine you will need to perform your Biotech tasks.
 
 Crafting:
 
-[iron][iron][iron]
-[iron][motor][iron]
-[iron][iron][iron]
+
 
 Use:
 
