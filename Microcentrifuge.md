@@ -2,7 +2,7 @@ The first machine you will need to perform your Biotech tasks.
 
 Crafting:
 
-
+![](https://i.imgur.com/zjuZXPu.png)
 
 Use:
 
